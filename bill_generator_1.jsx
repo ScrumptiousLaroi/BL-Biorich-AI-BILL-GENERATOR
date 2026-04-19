@@ -70,14 +70,11 @@ function BillPreview({ meta, buyer, items, printRef }) {
       <table style={{ width: "100%", borderCollapse: "collapse" }}>
         <tbody><tr>
           <td style={{ border: B, width: 88, textAlign: "center", verticalAlign: "middle", padding: 6 }}>
-            <svg width="72" height="72" viewBox="0 0 72 72">
-              <circle cx="36" cy="36" r="34" fill="#fff" stroke="#1a5c2a" strokeWidth="3"/>
-              <circle cx="36" cy="36" r="27" fill="#fff" stroke="#1a5c2a" strokeWidth="1"/>
-              <ellipse cx="33" cy="30" rx="10" ry="17" fill="#1a5c2a" transform="rotate(-18,33,30)" opacity="0.9"/>
-              <ellipse cx="39" cy="30" rx="10" ry="17" fill="#2d8a4a" transform="rotate(18,39,30)" opacity="0.8"/>
-              <circle cx="36" cy="42" r="3" fill="#1a5c2a"/>
-              <text x="36" y="58" textAnchor="middle" fontSize="6" fontWeight="bold" fill="#1a5c2a" fontFamily="Arial">BL BIORICH</text>
-            </svg>
+            <img
+              src="/media/logo.jpeg"
+              alt="BL Biorich logo"
+              style={{ width: 72, height: 72, objectFit: "contain" }}
+            />
           </td>
           <td style={{ border: B, textAlign: "center", verticalAlign: "middle", padding: "5px 10px" }}>
             <div style={{ fontSize: "8pt", fontWeight: "bold", letterSpacing: 1 }}>Tax Invoice</div>
